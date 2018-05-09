@@ -1,1 +1,1 @@
-a
+Bienvenidos a la página de informática.
